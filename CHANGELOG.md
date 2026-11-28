@@ -1,5 +1,10 @@
 # Changelog
 
+## 3.0.2
+
+- Actualiza Jackson Databind a `2.22.3`, SLF4J a `2.0.20` y D-Bus Java a `5.2.2` para las notificaciones de Linux.
+- Actualiza Mockito a `5.24.0` para las pruebas y los plugins Exec Maven a `3.6.4` y SonarScanner a `5.8.0.7211`.
+
 ## 3.0.1
 
 - Actualiza `io.github.jcprieto:loteria-navidad` de `7.0.0` a `8.0.0`, alineando la dependencia con Java 25.
