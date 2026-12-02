@@ -1,5 +1,10 @@
 # Changelog
 
+## 3.0.3
+
+- Actualiza Jackson Databind a `2.23.0` para la lectura de datos JSON.
+- Actualiza JaCoCo a `0.8.16`, Maven Surefire a `3.6.1` y Awaitility a `4.4.0`.
+
 ## 3.0.2
 
 - Actualiza Jackson Databind a `2.22.3`, SLF4J a `2.0.20` y D-Bus Java a `5.2.2` para las notificaciones de Linux.

@@ -17,6 +17,11 @@
     <url type="homepage">https://github.com/JCPrieto/LoteriasJava</url>
     <content_rating type="oars-1.1"/>
     <releases>
+        <release version="3.0.3" date="2026-12-02">
+            <description>
+                <p>Actualiza la biblioteca de lectura de datos JSON y las herramientas de pruebas y cobertura.</p>
+            </description>
+        </release>
         <release version="3.0.2" date="2026-11-28">
             <description>
                 <p>Actualiza las dependencias de lectura JSON, registro y notificaciones de Linux, además de las
