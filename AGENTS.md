@@ -11,13 +11,15 @@ packaged JAR.
 
 ## Build, Test, and Development Commands
 
-- `mvn clean package`: compiles Java 25 sources, copies dependencies into `target/libs`, builds
+Use the Maven Wrapper to run the project’s pinned Maven version. On Windows, use `.\mvnw.cmd`.
+
+- `./mvnw clean package`: compiles Java 25 sources, copies dependencies into `target/libs`, builds
   `target/LoteriaDeNavidad-<version>.jar`, and produces a distributable ZIP via the assembly plugin.
-- `mvn -Pdist-linux package`: builds Linux native package (`.deb`) using `jpackage`.
-- `mvn -Pdist-windows package`: builds Windows native package (`.msi`) using `jpackage`.
-- `mvn -Pdist-mac package`: builds macOS native package (`.dmg`) using `jpackage`.
-- `mvn test`: runs the unit test suite.
-- `mvn -Pcoverage verify`: runs verification with JaCoCo XML coverage report generation.
+- `./mvnw -Pdist-linux package`: builds Linux native package (`.deb`) using `jpackage`.
+- `./mvnw -Pdist-windows package`: builds Windows native package (`.msi`) using `jpackage`.
+- `./mvnw -Pdist-mac package`: builds macOS native package (`.dmg`) using `jpackage`.
+- `./mvnw test`: runs the unit test suite.
+- `./mvnw -Pcoverage verify`: runs verification with JaCoCo XML coverage report generation.
 - `java -jar target/LoteriaDeNavidad-<version>.jar`: runs the app locally after a build.
 - `./LoteriaDeNavidad.sh` or `LoteriaDeNavidad.bat`: runs the packaged JAR placed alongside these scripts.
 
