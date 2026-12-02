@@ -7,6 +7,8 @@ Aplicación para la comprobación de los numeros premiados de la lotería de Nav
 ### Requisitos ###
 
 * Java 25
+* Maven Wrapper descarga y verifica Maven `3.9.16` en la primera ejecución. Si usas tu instalación de Maven,
+  los perfiles de empaquetado nativo requieren Maven `3.9.0` o posterior.
 * Para generar paquetes nativos: JDK 25 con `jpackage` y las herramientas del sistema operativo.
 * Linux (Ubuntu): `dpkg-deb` (incluido por defecto) para crear `.deb`.
 * Windows: WiX Toolset para crear `.msi`.
@@ -16,11 +18,11 @@ Aplicación para la comprobación de los numeros premiados de la lotería de Nav
 
 Los paquetes se generan con Maven y `jpackage`. Debes ejecutar el comando en el SO destino.
 
-* Linux (Ubuntu): `mvn -Pdist-linux package`
+* Linux (Ubuntu): `./mvnw -Pdist-linux package`
   Salida: `target/dist/loteriadenavidad_<version>_amd64.deb`.
-* Windows: `mvn -Pdist-windows package`
+* Windows: `.\mvnw.cmd -Pdist-windows package`
   Salida: `target/dist/LoteriaDeNavidad-<version>.msi`.
-* macOS: `mvn -Pdist-mac package`
+* macOS: `./mvnw -Pdist-mac package`
   Salida: `target/dist/LoteriaDeNavidad-<version>.dmg`.
 
 Al instalar el paquete, la app queda disponible en el menú del sistema y se puede abrir con doble clic. Tanto los
@@ -45,7 +47,7 @@ La generación de paquetes nativos debe hacerse en el sistema operativo destino.
   * `java -version`
   * `jpackage --version`
 2. Genera el paquete:
-  * `mvn clean -Pdist-linux package`
+  * `./mvnw clean -Pdist-linux package`
 3. Resultado:
   * `target/dist/loteriadenavidad_<version>_amd64.deb`
 4. Verificación local (opcional):
@@ -80,7 +82,7 @@ Después, las nuevas versiones se reciben con:
 1. Instala JDK 25 (con `jpackage`) y WiX Toolset.
 2. Abre terminal en la raíz del proyecto.
 3. Genera el paquete:
-  * `mvn clean -Pdist-windows package`
+  * `.\mvnw.cmd clean -Pdist-windows package`
 4. Resultado:
   * `target/dist/LoteriaDeNavidad-<version>.msi`
 
@@ -89,7 +91,7 @@ Después, las nuevas versiones se reciben con:
 1. Instala JDK 25 (con `jpackage`) en macOS.
 2. Abre terminal en la raíz del proyecto.
 3. Genera el paquete:
-  * `mvn clean -Pdist-mac package`
+  * `./mvnw clean -Pdist-mac package`
 4. Resultado:
   * `target/dist/LoteriaDeNavidad-<version>.dmg`
 
@@ -114,7 +116,7 @@ El historial de versiones está disponible en [`CHANGELOG.md`](CHANGELOG.md).
 La documentación de publicación automática de `.deb` hacia el repositorio APT central está en:
 
 * [docs/apt-repository-cicd.md](docs/apt-repository-cicd.md)
-* El workflow de `CI` ejecuta el análisis de SonarQube con `mvn -Pcoverage verify sonar:sonar`, apoyándose en la
+* El workflow de `CI` ejecuta el análisis de SonarQube con `./mvnw -Pcoverage verify sonar:sonar`, apoyándose en la
   versión fijada de `sonar-maven-plugin` en `pom.xml` para evitar roturas por resolución dinámica del plugin.
 
 ### Licencia ###

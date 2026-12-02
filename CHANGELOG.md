@@ -1,5 +1,10 @@
 # Changelog
 
+## 3.0.4
+
+- Fija Maven `3.9.16` con Maven Wrapper para el desarrollo y GitHub Actions.
+- Actualiza Exec Maven Plugin a `3.7.0` en los perfiles de empaquetado nativo.
+
 ## 3.0.3
 
 - Actualiza Jackson Databind a `2.23.0` para la lectura de datos JSON.

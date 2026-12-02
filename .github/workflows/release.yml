@@ -27,7 +27,7 @@ jobs:
 
       - name: Read project version
         id: version
-        run: echo "version=$(mvn -q -DforceStdout help:evaluate -Dexpression=project.version)" >> "$GITHUB_OUTPUT"
+        run: echo "version=$(./mvnw -q -DforceStdout help:evaluate -Dexpression=project.version)" >> "$GITHUB_OUTPUT"
 
   build-linux:
     needs: metadata
@@ -49,7 +49,7 @@ jobs:
           sudo apt-get install -y fakeroot
 
       - name: Build Linux distribution package
-        run: mvn -B -DskipTests package -Pdist-linux
+        run: ./mvnw -B -DskipTests package -Pdist-linux
 
       - name: Verify Linux package was generated
         run: ls -la target/dist/*.deb
@@ -78,7 +78,7 @@ jobs:
           cache: maven
 
       - name: Build Windows distribution package
-        run: mvn -B -DskipTests package -Pdist-windows
+        run: .\mvnw.cmd -B -DskipTests package -Pdist-windows
 
       - name: Verify Windows package was generated
         shell: pwsh
@@ -111,7 +111,7 @@ jobs:
           cache: maven
 
       - name: Build macOS distribution package
-        run: mvn -B -DskipTests package -Pdist-mac
+        run: ./mvnw -B -DskipTests package -Pdist-mac
 
       - name: Verify macOS package was generated
         run: ls -la target/dist/*.dmg
