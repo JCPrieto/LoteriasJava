@@ -17,6 +17,11 @@
     <url type="homepage">https://github.com/JCPrieto/LoteriasJava</url>
     <content_rating type="oars-1.1"/>
     <releases>
+        <release version="3.0.5" date="2026-12-11">
+            <description>
+                <p>Actualiza Maven y las herramientas de pruebas, análisis y empaquetado nativo.</p>
+            </description>
+        </release>
         <release version="3.0.4" date="2026-12-02">
             <description>
                 <p>Actualiza Maven y el complemento utilizado para generar los instaladores nativos.</p>

@@ -7,8 +7,8 @@ Aplicación para la comprobación de los numeros premiados de la lotería de Nav
 ### Requisitos ###
 
 * Java 25
-* Maven Wrapper descarga y verifica Maven `3.9.16` en la primera ejecución. Si usas tu instalación de Maven,
-  los perfiles de empaquetado nativo requieren Maven `3.9.0` o posterior.
+* Maven Wrapper descarga y verifica Maven `3.10.2` en la primera ejecución. Si usas tu instalación de Maven,
+  los perfiles de empaquetado nativo requieren Maven `3.9.0` o posterior y el análisis de SonarQube requiere Maven `3.10.0` o posterior.
 * Para generar paquetes nativos: JDK 25 con `jpackage` y las herramientas del sistema operativo.
 * Linux (Ubuntu): `dpkg-deb` (incluido por defecto) para crear `.deb`.
 * Windows: WiX Toolset para crear `.msi`.

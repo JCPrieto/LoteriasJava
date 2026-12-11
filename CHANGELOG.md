@@ -1,5 +1,10 @@
 # Changelog
 
+## 3.0.5
+
+- Actualiza Maven Wrapper para usar Maven `3.10.2`.
+- Actualiza Mockito a `5.25.0`, Exec Maven Plugin a `3.8.0` y SonarScanner a `5.9.0.7382`.
+
 ## 3.0.4
 
 - Fija Maven `3.9.16` con Maven Wrapper para el desarrollo y GitHub Actions.
