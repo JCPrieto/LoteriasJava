@@ -1,5 +1,10 @@
 # Changelog
 
+## 3.0.6
+
+- Actualiza Jackson Databind a `2.23.1` para la lectura de datos JSON.
+- Actualiza Maven a `3.10.3` y Maven Surefire a `3.7.0`.
+
 ## 3.0.5
 
 - Actualiza Maven Wrapper para usar Maven `3.10.2`.
