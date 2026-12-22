@@ -1,5 +1,9 @@
 # Changelog
 
+## 3.0.7
+
+- Actualiza `io.github.jcprieto:loteria-navidad` de `8.0.0` a `8.0.9` para mejorar la consulta de premios durante el sorteo de Navidad.
+
 ## 3.0.6
 
 - Actualiza Jackson Databind a `2.23.1` para la lectura de datos JSON.
