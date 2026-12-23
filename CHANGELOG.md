@@ -1,5 +1,9 @@
 # Changelog
 
+## 3.0.8
+
+- Actualiza Awaitility a `4.4.1` para las pruebas asíncronas.
+
 ## 3.0.7
 
 - Actualiza `io.github.jcprieto:loteria-navidad` de `8.0.0` a `8.0.9` para mejorar la consulta de premios durante el sorteo de Navidad.
