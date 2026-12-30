@@ -1,5 +1,9 @@
 # Changelog
 
+## 3.0.9
+
+- Actualiza Maven Wrapper a `3.4.0` para descargar y verificar Maven `3.10.3` mediante Java.
+
 ## 3.0.8
 
 - Actualiza Awaitility a `4.4.1` para las pruebas asíncronas.
